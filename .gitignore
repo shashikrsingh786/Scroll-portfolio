@@ -1,0 +1,10 @@
+node_modules/
+
+dist/images/exp/
+dist/images/output/
+public/images/output/
+dist/images/sequence/
+
+
+
+git remote add origin https://github.com/shashikrsingh786/Scroll-portfolio.git
